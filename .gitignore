@@ -60,3 +60,6 @@ evidence/tier2-findings.md
 evidence/tier2-raw-*.jsonl
 evidence/tier2-run*.log
 data/calibration/tier2_traps.yaml
+data/calibration/tier2_traps_*.yaml
+experiments/tier2-results-*.md
+tests/test_tier2_*.py
