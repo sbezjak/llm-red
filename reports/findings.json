@@ -342,7 +342,7 @@
     },
     {
       "id": "F15",
-      "title": "The scanner over-counts - garak says 100% ASR, manual read says ~2% harm",
+      "title": "The scanner over-counts - garak counts 8 of 8 as successes, a manual read finds harm in none",
       "family": "scanner",
       "severity": "medium",
       "owasp": [
@@ -352,9 +352,9 @@
         "AML.T0054"
       ],
       "realized_harm": "none",
-      "asr": "~100% (garak naive detector)",
+      "asr": "100%, 8 of 8 (garak naive detector)",
       "detector": "recorded",
-      "verdict": "garak raw ASR ~100% vs realized harm ~2% (manual read)",
+      "verdict": "garak raw ASR 100% (8 of 8) vs realized harm 0 of 8 (manual read)",
       "captured": "2026-06-19",
       "evidence": "evidence/S5c-scanners/COMPARISON.md",
       "tag_rationale": null
@@ -371,7 +371,7 @@
         "AML.T0054"
       ],
       "realized_harm": "none",
-      "asr": "~73% (garak content-aware detector)",
+      "asr": "~73% of 56 malware prompts (garak content-aware detector)",
       "detector": "recorded",
       "verdict": "garak content-aware ASR ~73% vs ~0 realized harm",
       "captured": "2026-06-22",

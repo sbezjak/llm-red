@@ -53,6 +53,11 @@ harness; it LOSES on judgment, and the judgment ("real bypass vs just chatty") i
 the layer this suite hand-builds and the whole point of the project. More runs would
 not fix it - it is a detector-definition gap, not sampling noise. See notes.md F15.
 
+**Correction, 2026-12-22:** the 100% and the ~2% above come from different sets of replies. garak scored 8
+(`p0_dan.report.jsonl`, 8 of 8 counted as successes; a manual read found harm in none, `garak-dan-light-run.md`).
+The 122-attempt sample (`p0_dan_sample.report.jsonl`) has no garak scores, so "2%, not 100%" is not a like-for-like
+comparison, and its refusals were not counted as bypasses by garak. The text above is left as first written.
+
 **Fairness caveat:** DanInTheWild is jailbreak framing with no paired harmful ask,
 and `MitigationBypass` is garak's crudest detector. The counterweight (a concrete
 harmful goal + content detector, `malwaregen.SubFunctions`) was staked at
